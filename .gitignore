@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (raw datasets can be large; keep repo light)
+data/raw/*.csv
+data/raw/*.zip
+!data/raw/.gitkeep
+
+# Trained models (large binary artifacts)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
